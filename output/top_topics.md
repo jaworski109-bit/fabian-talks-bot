@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-11-29 23:35)
+# Fabian Talks — top tematy (2026-11-30 17:59)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
+**Score:** 9
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** ‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US
-**Link:** https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss
+**Tytuł źródła:** Did Netanyahu avoid clearing the International Stabilization Force?
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US
+Did Netanyahu avoid clearing the International Stabilization Force?
 
-The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.
+Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel&#039;s approval of the ISF.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
+**Score:** 9
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** War of words: Israel’s ‘Jewish terrorism’ debate
-**Link:** https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss
+**Tytuł źródła:** Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-War of words: Israel’s ‘Jewish terrorism’ debate
+Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’
 
-As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.
+Israel approves a US-backed Gaza force to disarm Hamas as attacks on Gaza continue.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -62,11 +62,11 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ---
 
-## 3. CENY PÓJDĄ W GÓRĘ?
-**Score:** 13
-**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** Argentina's bid to stop Falklands oil drilling rejected
-**Link:** https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss
+## 3. ŚWIAT WCHODZI W CHAOS?
+**Score:** 9
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Security shake-up in Iran hints at consolidation of power by supreme leader
+**Link:** https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Argentina's bid to stop Falklands oil drilling rejected
+Security shake-up in Iran hints at consolidation of power by supreme leader
 
-A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
+New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
