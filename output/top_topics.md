@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-11-30 17:59)
+# Fabian Talks — top tematy (2026-12-01 08:25)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
+**Score:** 16
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Did Netanyahu avoid clearing the International Stabilization Force?
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss
+**Tytuł źródła:** Israel’s Eisenkot speaks with Trump amid push to form government
+**Link:** https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Did Netanyahu avoid clearing the International Stabilization Force?
+Israel’s Eisenkot speaks with Trump amid push to form government
 
-Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel&#039;s approval of the ISF.
+The former military chief discusses Iran in first known conversation with the US president.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss
+**Score:** 13
+**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Cosmetics a luxury for Palestinians in Gaza as shortages bite
+**Link:** https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’
+Cosmetics a luxury for Palestinians in Gaza as shortages bite
 
-Israel approves a US-backed Gaza force to disarm Hamas as attacks on Gaza continue.
+As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -65,8 +65,8 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ## 3. ŚWIAT WCHODZI W CHAOS?
 **Score:** 9
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Security shake-up in Iran hints at consolidation of power by supreme leader
-**Link:** https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss
+**Tytuł źródła:** First Palestinian to face death penalty under new law
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Security shake-up in Iran hints at consolidation of power by supreme leader
+First Palestinian to face death penalty under new law
 
-New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.
+Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
