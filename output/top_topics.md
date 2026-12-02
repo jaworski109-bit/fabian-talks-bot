@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-01 08:25)
+# Fabian Talks — top tematy (2026-12-02 14:44)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 16
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Israel’s Eisenkot speaks with Trump amid push to form government
-**Link:** https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss
+**Score:** 17
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea
+**Link:** https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israel’s Eisenkot speaks with Trump amid push to form government
+EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea
 
-The former military chief discusses Iran in first known conversation with the US president.
+Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -33,9 +33,9 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
 **Score:** 13
-**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** Cosmetics a luxury for Palestinians in Gaza as shortages bite
-**Link:** https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Israel’s ‘religious war’ threatens Christian survival in the Holy Land
+**Link:** https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Cosmetics a luxury for Palestinians in Gaza as shortages bite
+Israel’s ‘religious war’ threatens Christian survival in the Holy Land
 
-As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.
+Israeli settler attacks on our churches expose the religious extremism the West continues to enable.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
+**Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** First Palestinian to face death penalty under new law
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss
+**Tytuł źródła:** At least six killed in Russian strike on Ukraine’s Kharkiv
+**Link:** https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-First Palestinian to face death penalty under new law
+At least six killed in Russian strike on Ukraine’s Kharkiv
 
-Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.
+Russia also shot down 852 Ukrainian drones overnight, in one of Kyiv&#039;s biggest assaults in the nearly five-year war.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
