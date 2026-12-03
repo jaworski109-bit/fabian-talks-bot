@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-02 14:44)
+# Fabian Talks — top tematy (2026-12-03 19:11)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 17
-**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea
-**Link:** https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss
+**Score:** 18
+**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł
+**Tytuł źródła:** Tech companies issue urgent call for advanced security over AI threat
+**Link:** https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea
+Tech companies issue urgent call for advanced security over AI threat
 
-Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.
+Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -34,8 +34,8 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ## 2. ŚWIAT WCHODZI W CHAOS?
 **Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Israel’s ‘religious war’ threatens Christian survival in the Holy Land
-**Link:** https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss
+**Tytuł źródła:** ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israel’s ‘religious war’ threatens Christian survival in the Holy Land
+ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’
 
-Israeli settler attacks on our churches expose the religious extremism the West continues to enable.
+ISF commander says troops are &#039;ready&#039; to &#039;demilitarise&#039; Gaza more than three years after Israel’s genocidal war began.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -65,8 +65,8 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ## 3. ŚWIAT WCHODZI W CHAOS?
 **Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** At least six killed in Russian strike on Ukraine’s Kharkiv
-**Link:** https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss
+**Tytuł źródła:** Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board
+**Link:** https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-At least six killed in Russian strike on Ukraine’s Kharkiv
+Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board
 
-Russia also shot down 852 Ukrainian drones overnight, in one of Kyiv&#039;s biggest assaults in the nearly five-year war.
+Israel&#039;s transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
