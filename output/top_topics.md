@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-06 23:48)
+# Fabian Talks — top tematy (2026-12-07 18:05)
 
 ## 1. ORMUZ ZAPŁONIE?
 **Score:** 15
 **Powody:** wpływ na ceny/handel, czytelny tytuł, silny trigger Ormuz
-**Tytuł źródła:** Pilot rescued after US fighter jet downed in Strait of Hormuz
-**Link:** https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss
+**Tytuł źródła:** Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
+**Link:** https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Ormuz znowu wraca na pierwszy plan.
@@ -16,9 +16,9 @@ To nie jest tylko geopolityka.
 To jest koszt życia.
 
 ### Tekst pod post
-Pilot rescued after US fighter jet downed in Strait of Hormuz
+Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
-Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".
+The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -34,9 +34,9 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
 **Score:** 13
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, pilność/tempo, czytelny tytuł
-**Tytuł źródła:** Israel coalition live: Eisenkot reaches agreement to form new government
-**Link:** https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Iranians fear renewed attacks despite Israel’s leadership change
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -47,9 +47,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israel coalition live: Eisenkot reaches agreement to form new government
+Iranians fear renewed attacks despite Israel’s leadership change
 
-Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament&#039;s approval to unseat Benjamin Netanyahu.
+Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -64,10 +64,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł
-**Tytuł źródła:** Houthi drone strikes iconic Riyadh tower
-**Link:** https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss
+**Score:** 13
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Norway FM: Israeli government created ‘permissive environment’ for Gaza war
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -78,9 +78,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Houthi drone strikes iconic Riyadh tower
+Norway FM: Israeli government created ‘permissive environment’ for Gaza war
 
-The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.
+Norway’s Foreign Minister Espen Barth Eide says Israel&#039;s government has undermined respect for international law.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
