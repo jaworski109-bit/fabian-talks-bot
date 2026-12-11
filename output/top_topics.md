@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-10 21:45)
+# Fabian Talks — top tematy (2026-12-11 22:43)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
 **Score:** 11
-**Powody:** konflikt/eskalacja, wpływ na ceny/handel, czytelny tytuł
-**Tytuł źródła:** Gulf economies signal ‘business as usual’ despite regional storm clouds
-**Link:** https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka
+**Tytuł źródła:** US Dems make last-minute push to stop Iran war funding in shutdown standoff
+**Link:** https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Gulf economies signal ‘business as usual’ despite regional storm clouds
+US Dems make last-minute push to stop Iran war funding in shutdown standoff
 
-Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.
+With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -31,11 +31,11 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ---
 
-## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, czytelny tytuł
-**Tytuł źródła:** Ukrainian strike on Russian city of Taganrog kills 14, authorities say
-**Link:** https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss
+## 2. CENY PÓJDĄ W GÓRĘ?
+**Score:** 11
+**Powody:** duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales
+**Link:** https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Ukrainian strike on Russian city of Taganrog kills 14, authorities say
+Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales
 
-Nine people were still missing following the attack on Wednesday, local authorities said.
+Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** pilność/tempo, czytelny tytuł
-**Tytuł źródła:** Data of 1.7 million passengers stolen in Singapore Changi airport hack
-**Link:** https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss
+**Score:** 9
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Can Gadi Eisenkot deliver political change in Israel?
+**Link:** https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Data of 1.7 million passengers stolen in Singapore Changi airport hack
+Can Gadi Eisenkot deliver political change in Israel?
 
-The airport is now warning passengers to be on alert for scam calls or emails.
+New Israeli prime minister is leading a politically disparate coalition government.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
