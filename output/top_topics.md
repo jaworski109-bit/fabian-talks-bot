@@ -1,4 +1,4 @@
-# Fabian Talks — top tematy (2026-12-19 11:20)
+# Fabian Talks — top tematy (2026-12-19 20:46)
 
 ## 1. CENY PÓJDĄ W GÓRĘ?
 **Score:** 16
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** ‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
-**Link:** https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss
+**Score:** 15
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka
+**Tytuł źródła:** Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
+**Link:** https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
+Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
 
-Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.
+The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
-**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
-**Link:** https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss
+**Score:** 10
+**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł
+**Tytuł źródła:** US says thousands of Somali refugees could be deported
+**Link:** https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+US says thousands of Somali refugees could be deported
 
-Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.
+The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
