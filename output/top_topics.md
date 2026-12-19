@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-18 21:29)
+# Fabian Talks — top tematy (2026-12-19 11:20)
 
-## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Protesters rally outside Israeli Embassy in Kathmandu
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss
+## 1. CENY PÓJDĄ W GÓRĘ?
+**Score:** 16
+**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Fiji extends state of disaster as El Niño fuels severe drought
+**Link:** https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Protesters rally outside Israeli Embassy in Kathmandu
+Fiji extends state of disaster as El Niño fuels severe drought
 
-Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.
+Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
+**Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal
-**Link:** https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
+**Tytuł źródła:** ‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
+**Link:** https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal
+‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
 
-PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
+Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Israel returns Palestinian teenagers’ bodies after months of withholding
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss
+**Score:** 13
+**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+**Link:** https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israel returns Palestinian teenagers’ bodies after months of withholding
+‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
 
-Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.
+Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
