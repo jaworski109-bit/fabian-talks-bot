@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-20 11:28)
+# Fabian Talks — top tematy (2026-12-20 20:58)
 
 ## 1. CENY PÓJDĄ W GÓRĘ?
-**Score:** 16
-**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** Fiji extends state of disaster as El Niño fuels severe drought
-**Link:** https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
+**Score:** 20
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Who is Iran’s new oil minister, Hamid Bovard?
+**Link:** https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Fiji extends state of disaster as El Niño fuels severe drought
+Who is Iran’s new oil minister, Hamid Bovard?
 
-Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
+Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł
-**Tytuł źródła:** US says thousands of Somali refugees could be deported
-**Link:** https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+**Score:** 13
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Vance calls out hecklers as he's booed at conservative conference
+**Link:** https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-US says thousands of Somali refugees could be deported
+Vance calls out hecklers as he's booed at conservative conference
 
-The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
+The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Rhetoric vs reality: Israel’s new PR offensive
-**Link:** https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss
+**Score:** 11
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, czytelny tytuł
+**Tytuł źródła:** Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
+**Link:** https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Rhetoric vs reality: Israel’s new PR offensive
+Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
 
-Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.
+More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
