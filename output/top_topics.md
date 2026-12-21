@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-21 13:57)
+# Fabian Talks — top tematy (2026-12-21 23:57)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
 **Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** French FM enters Gaza, calls on Israel to lift blockade
-**Link:** https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss
+**Tytuł źródła:** Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
+**Link:** https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-French FM enters Gaza, calls on Israel to lift blockade
+Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
 
-Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.
+US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -34,8 +34,8 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ## 2. ŚWIAT WCHODZI W CHAOS?
 **Score:** 9
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
-**Link:** https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss
+**Tytuł źródła:** Israel orders Palestinians near Jerusalem to demolish their own homes
+**Link:** https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
+Israel orders Palestinians near Jerusalem to demolish their own homes
 
-Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.
+Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 7
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka
-**Tytuł źródła:** ‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida
-**Link:** https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss
+**Score:** 9
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** Will Benjamin Netanyahu be able to make a comeback?
+**Link:** https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida
+Will Benjamin Netanyahu be able to make a comeback?
 
-Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.
+Israel’s former prime minister calls on supporters to demonstrate.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
