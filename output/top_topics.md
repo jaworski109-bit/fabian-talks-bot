@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-20 20:58)
+# Fabian Talks — top tematy (2026-12-21 13:57)
 
-## 1. CENY PÓJDĄ W GÓRĘ?
-**Score:** 20
-**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** Who is Iran’s new oil minister, Hamid Bovard?
-**Link:** https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss
+## 1. ŚWIAT WCHODZI W CHAOS?
+**Score:** 13
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
+**Tytuł źródła:** French FM enters Gaza, calls on Israel to lift blockade
+**Link:** https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Who is Iran’s new oil minister, Hamid Bovard?
+French FM enters Gaza, calls on Israel to lift blockade
 
-Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
+Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
+**Score:** 9
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Vance calls out hecklers as he's booed at conservative conference
-**Link:** https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss
+**Tytuł źródła:** Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
+**Link:** https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Vance calls out hecklers as he's booed at conservative conference
+Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
 
-The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
+Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 11
-**Powody:** konflikt/eskalacja, wpływ na ceny/handel, czytelny tytuł
-**Tytuł źródła:** Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
-**Link:** https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss
+**Score:** 7
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka
+**Tytuł źródła:** ‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida
+**Link:** https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea
+‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida
 
-More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.
+Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
