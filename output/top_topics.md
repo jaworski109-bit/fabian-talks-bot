@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-23 12:57)
+# Fabian Talks — top tematy (2026-12-23 22:28)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 22
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka
-**Tytuł źródła:** Did Trump and Eisenkot strike a chord on Iran war in first meeting?
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss
+**Score:** 29
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** ‘Toyflation’ hits Christmas gift prices in US
+**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Did Trump and Eisenkot strike a chord on Iran war in first meeting?
+‘Toyflation’ hits Christmas gift prices in US
 
-Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.
+Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 20
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Are the US and Israel shifting strategy in the war on Iran?
-**Link:** https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss
+**Score:** 14
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka
+**Tytuł źródła:** No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+**Link:** https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Are the US and Israel shifting strategy in the war on Iran?
+No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
 
-Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.
+In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 20
+**Score:** 13
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting
-**Link:** https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss
+**Tytuł źródła:** Is Iran’s influence in the Middle East waning?
+**Link:** https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting
+Is Iran’s influence in the Middle East waning?
 
-The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.
+Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
