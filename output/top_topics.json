@@ -1,18 +1,21 @@
 {
-  "generated_at": "2026-12-24T13:02:34.355051",
+  "generated_at": "2026-12-24T22:24:27.634799",
   "topics": [
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "score": 14,
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "summary": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "score": 22,
       "reasons": [
         "konflikt/eskalacja",
-        "duże państwa/geopolityka"
+        "wpływ na ceny/handel",
+        "duże państwa/geopolityka",
+        "czytelny tytuł",
+        "silny trigger Ormuz"
       ],
-      "thumbnail": "ŚWIAT WCHODZI W CHAOS?",
-      "reel_text": "Na świecie znowu rośnie napięcie.\nAle najważniejsze pytanie brzmi jedno:\nczy za chwilę zapłacisz za to wyższą ceną życia?\n\nBo największe kryzysy zaczynają się daleko,\na kończą w Twoim portfelu.",
-      "post_text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting\n\nIn his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".\n\nTu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.\n\nMyślisz, że to realne zagrożenie dla cen… czy tylko straszenie rynków?",
+      "thumbnail": "ORMUZ ZAPŁONIE?",
+      "reel_text": "Ormuz znowu wraca na pierwszy plan.\nStatki, sankcje i nerwy między mocarstwami rosną.\nA kiedy ten punkt zapalny się rusza,\nświat zaczyna płacić za handel, transport i paliwa.\n\nTo nie jest tylko geopolityka.\nTo jest koszt życia.",
+      "post_text": "Two Indian crew missing after tankers struck off Oman coast\n\nIran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.\n\nTu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.\n\nMyślisz, że to realne zagrożenie dla cen… czy tylko straszenie rynków?",
       "follow_hook": "Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na rachunku.",
       "hashtags": [
         "#wojna",
@@ -45,18 +48,17 @@
       ]
     },
     {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "score": 9,
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "summary": "Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "score": 6,
       "reasons": [
         "konflikt/eskalacja",
-        "duże państwa/geopolityka",
         "czytelny tytuł"
       ],
       "thumbnail": "ŚWIAT WCHODZI W CHAOS?",
       "reel_text": "Na świecie znowu rośnie napięcie.\nAle najważniejsze pytanie brzmi jedno:\nczy za chwilę zapłacisz za to wyższą ceną życia?\n\nBo największe kryzysy zaczynają się daleko,\na kończą w Twoim portfelu.",
-      "post_text": "Finland says unmanned object shot down after crossing eastern border with Russia\n\nOfficials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.\n\nTu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.\n\nMyślisz, że to realne zagrożenie dla cen… czy tylko straszenie rynków?",
+      "post_text": "Yemen’s children take on the burden of feeding families as war rages\n\nYemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.\n\nTu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.\n\nMyślisz, że to realne zagrożenie dla cen… czy tylko straszenie rynków?",
       "follow_hook": "Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na rachunku.",
       "hashtags": [
         "#wojna",

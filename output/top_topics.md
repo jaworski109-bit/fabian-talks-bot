@@ -1,23 +1,24 @@
-# Fabian Talks — top tematy (2026-12-24 13:02)
+# Fabian Talks — top tematy (2026-12-24 22:24)
 
-## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 14
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka
-**Tytuł źródła:** No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-**Link:** https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss
+## 1. ORMUZ ZAPŁONIE?
+**Score:** 22
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, silny trigger Ormuz
+**Tytuł źródła:** Two Indian crew missing after tankers struck off Oman coast
+**Link:** https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss
 
 ### Tekst na rolkę
-Na świecie znowu rośnie napięcie.
-Ale najważniejsze pytanie brzmi jedno:
-czy za chwilę zapłacisz za to wyższą ceną życia?
+Ormuz znowu wraca na pierwszy plan.
+Statki, sankcje i nerwy między mocarstwami rosną.
+A kiedy ten punkt zapalny się rusza,
+świat zaczyna płacić za handel, transport i paliwa.
 
-Bo największe kryzysy zaczynają się daleko,
-a kończą w Twoim portfelu.
+To nie jest tylko geopolityka.
+To jest koszt życia.
 
 ### Tekst pod post
-No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+Two Indian crew missing after tankers struck off Oman coast
 
-In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +64,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Finland says unmanned object shot down after crossing eastern border with Russia
-**Link:** https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss
+**Score:** 6
+**Powody:** konflikt/eskalacja, czytelny tytuł
+**Tytuł źródła:** Yemen’s children take on the burden of feeding families as war rages
+**Link:** https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +78,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Finland says unmanned object shot down after crossing eastern border with Russia
+Yemen’s children take on the burden of feeding families as war rages
 
-Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
+Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
