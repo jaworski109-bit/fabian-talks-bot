@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-27 21:46)
+# Fabian Talks — top tematy (2026-12-28 15:18)
 
 ## 1. CENY PÓJDĄ W GÓRĘ?
-**Score:** 15
-**Powody:** duże państwa/geopolityka, pilność/tempo, czytelny tytuł, mocny trigger portfel/paliwo
-**Tytuł źródła:** Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’
-**Link:** https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss
+**Score:** 28
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Death toll in Israel’s genocidal war on Gaza rises to 75,000
+**Link:** https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’
+Death toll in Israel’s genocidal war on Gaza rises to 75,000
 
-Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.
+Israel continues to attack the strip despite the &#039;ceasefire&#039; as fuel shortages shut off generators at two hospitals.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Gaza’s displaced children share their wishes for 2027
-**Link:** https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss
+**Score:** 18
+**Powody:** konflikt/eskalacja, pilność/tempo, czytelny tytuł
+**Tytuł źródła:** Frank Gardner: Cuba strike 'hasn't come out of nowhere'
+**Link:** https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Gaza’s displaced children share their wishes for 2027
+Frank Gardner: Cuba strike 'hasn't come out of nowhere'
 
-Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.
+In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -62,11 +62,11 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ---
 
-## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, czytelny tytuł
-**Tytuł źródła:** Funeral held for Hezbollah commander killed in Israeli strike
-**Link:** https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss
+## 3. CENY PÓJDĄ W GÓRĘ?
+**Score:** 13
+**Powody:** wpływ na ceny/handel, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** How months of oil blockades, rhetoric preceded the US strikes on Cuba
+**Link:** https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Funeral held for Hezbollah commander killed in Israeli strike
+How months of oil blockades, rhetoric preceded the US strikes on Cuba
 
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+Trump warned Cuba repeatedly in 2026, calling it a &#039;failed state&#039; and hinting at military action throughout the year.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
