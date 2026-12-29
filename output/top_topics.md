@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-29 14:22)
+# Fabian Talks — top tematy (2026-12-29 22:58)
 
 ## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 23
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, pilność/tempo
-**Tytuł źródła:** Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace
-**Link:** https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss
+**Score:** 20
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka, pilność/tempo, czytelny tytuł
+**Tytuł źródła:** UN Security Council members spar over US strike on Cuba, international law
+**Link:** https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace
+UN Security Council members spar over US strike on Cuba, international law
 
-Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.
+China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -32,10 +32,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
+**Score:** 16
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** The Cuba attack: A desperate attempt to distract
-**Link:** https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss
+**Tytuł źródła:** UK PM ‘can’t support’ but avoids condemning US attack on Cuba
+**Link:** https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-The Cuba attack: A desperate attempt to distract
+UK PM ‘can’t support’ but avoids condemning US attack on Cuba
 
-Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.
+Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, czytelny tytuł
-**Tytuł źródła:** Funeral held for Hezbollah commander killed in Israeli strike
-**Link:** https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss
+**Score:** 14
+**Powody:** konflikt/eskalacja, duże państwa/geopolityka
+**Tytuł źródła:** US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+**Link:** https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Funeral held for Hezbollah commander killed in Israeli strike
+US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
