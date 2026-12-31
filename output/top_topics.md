@@ -1,10 +1,10 @@
-# Fabian Talks — top tematy (2026-12-30 23:49)
+# Fabian Talks — top tematy (2026-12-31 13:45)
 
-## 1. ŚWIAT WCHODZI W CHAOS?
-**Score:** 16
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba
-**Link:** https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss
+## 1. CENY PÓJDĄ W GÓRĘ?
+**Score:** 25
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, czytelny tytuł, mocny trigger portfel/paliwo
+**Tytuł źródła:** Oil prices spike after reports Trump considering new strikes on Iran
+**Link:** https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -15,9 +15,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba
+Oil prices spike after reports Trump considering new strikes on Iran
 
-A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.
+Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -31,11 +31,11 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 
 ---
 
-## 2. ŚWIAT WCHODZI W CHAOS?
-**Score:** 10
-**Powody:** konflikt/eskalacja, czytelny tytuł
-**Tytuł źródła:** Israeli strike in Tripoli marks first attack in northern Lebanon since June
-**Link:** https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss
+## 2. CENY PÓJDĄ W GÓRĘ?
+**Score:** 23
+**Powody:** konflikt/eskalacja, wpływ na ceny/handel, duże państwa/geopolityka, mocny trigger portfel/paliwo
+**Tytuł źródła:** Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+**Link:** https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -46,9 +46,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israeli strike in Tripoli marks first attack in northern Lebanon since June
+Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
 
-The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.
+Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 9
+**Score:** 16
 **Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Israeli president condemns racism after attacks on Palestinian citizens
-**Link:** https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss
+**Tytuł źródła:** Tehran says scientists assassinated: Israel’s history of killings in Iran
+**Link:** https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Israeli president condemns racism after attacks on Palestinian citizens
+Tehran says scientists assassinated: Israel’s history of killings in Iran
 
-Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
+Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
