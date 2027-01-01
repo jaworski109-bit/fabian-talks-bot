@@ -1,4 +1,4 @@
-# Fabian Talks — top tematy (2027-01-01 14:19)
+# Fabian Talks — top tematy (2027-01-01 23:06)
 
 ## 1. CENY PÓJDĄ W GÓRĘ?
 **Score:** 23
@@ -63,10 +63,10 @@ Obserwuj Fabian Talks — bo tu zobaczysz konsekwencje, zanim poczujesz je na ra
 ---
 
 ## 3. ŚWIAT WCHODZI W CHAOS?
-**Score:** 13
-**Powody:** konflikt/eskalacja, duże państwa/geopolityka, czytelny tytuł
-**Tytuł źródła:** Hundreds of thousands march in Istanbul in solidarity with Gaza
-**Link:** https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss
+**Score:** 10
+**Powody:** konflikt/eskalacja, czytelny tytuł
+**Tytuł źródła:** Al Jazeera cameraman killed in drone strike on hotel in Sudan
+**Link:** https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss
 
 ### Tekst na rolkę
 Na świecie znowu rośnie napięcie.
@@ -77,9 +77,9 @@ Bo największe kryzysy zaczynają się daleko,
 a kończą w Twoim portfelu.
 
 ### Tekst pod post
-Hundreds of thousands march in Istanbul in solidarity with Gaza
+Al Jazeera cameraman killed in drone strike on hotel in Sudan
 
-Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.
+Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 
 Tu nie chodzi już tylko o politykę. Jeśli napięcie wokół tego tematu wzrośnie, rynek może przerzucić koszt na paliwo, transport i ceny. I właśnie dlatego to jest temat dla zwykłego człowieka, a nie tylko dla ekspertów.
 
